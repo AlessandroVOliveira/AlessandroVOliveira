@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 98" width="100" height="98" role="img">
+<title>Docker</title>
+<style>@media (prefers-reduced-motion: no-preference){.logo{animation:hop 8s ease-in-out 1.20s infinite}}@keyframes hop{0%,12%,100%{transform:none}6%{transform:translateY(-4px)}}</style>
+<rect x=".5" y=".5" width="99" height="91" rx="12" fill="none" stroke="#d9dcd5"/>
+<g class="logo"><path transform="translate(34 18) scale(1.3333)" fill="#2f6390" d="M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z"/></g>
+<text x="50.0" y="74" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#5f625b" text-anchor="middle" xml:space="preserve">Docker</text>
+</svg>

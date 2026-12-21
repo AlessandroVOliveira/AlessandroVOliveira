@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 238" width="412" height="238" role="img">
+<title>Linguagens em repositórios públicos. Python 36.3%, TypeScript 21.3%, JavaScript 19.4%, HTML 9.4%, TeX 5.0%</title>
+<rect x=".5" y=".5" width="411" height="231" rx="12" fill="none" stroke="#30353a"/>
+<text x="24" y="40" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#eceee8" text-anchor="start" xml:space="preserve">Linguagens</text>
+<text x="388" y="40" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#a3a69e" text-anchor="end" xml:space="preserve">média por repo público</text>
+<text x="24" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#a3a69e" text-anchor="start" xml:space="preserve">Python</text>
+<rect x="140" y="68" width="184" height="6" rx="3" fill="#1f2429"/>
+<rect x="140" y="68" width="184.0" height="6" rx="3" fill="#86b4dd"/>
+<text x="388" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eceee8" text-anchor="end" xml:space="preserve">36,3%</text>
+<text x="24" y="108" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#a3a69e" text-anchor="start" xml:space="preserve">TypeScript</text>
+<rect x="140" y="100" width="184" height="6" rx="3" fill="#1f2429"/>
+<rect x="140" y="100" width="107.9" height="6" rx="3" fill="#8fc583"/>
+<text x="388" y="108" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eceee8" text-anchor="end" xml:space="preserve">21,3%</text>
+<text x="24" y="140" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#a3a69e" text-anchor="start" xml:space="preserve">JavaScript</text>
+<rect x="140" y="132" width="184" height="6" rx="3" fill="#1f2429"/>
+<rect x="140" y="132" width="98.4" height="6" rx="3" fill="#d9b45e"/>
+<text x="388" y="140" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eceee8" text-anchor="end" xml:space="preserve">19,4%</text>
+<text x="24" y="172" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#a3a69e" text-anchor="start" xml:space="preserve">HTML</text>
+<rect x="140" y="164" width="184" height="6" rx="3" fill="#1f2429"/>
+<rect x="140" y="164" width="47.7" height="6" rx="3" fill="#a99ee6"/>
+<text x="388" y="172" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eceee8" text-anchor="end" xml:space="preserve">9,4%</text>
+<text x="24" y="204" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#a3a69e" text-anchor="start" xml:space="preserve">TeX</text>
+<rect x="140" y="196" width="184" height="6" rx="3" fill="#1f2429"/>
+<rect x="140" y="196" width="25.4" height="6" rx="3" fill="#e5946f"/>
+<text x="388" y="204" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#eceee8" text-anchor="end" xml:space="preserve">5,0%</text>
+</svg>

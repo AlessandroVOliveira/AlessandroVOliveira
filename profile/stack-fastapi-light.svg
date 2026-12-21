@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 98" width="100" height="98" role="img">
+<title>FastAPI</title>
+<style>@media (prefers-reduced-motion: no-preference){.logo{animation:hop 8s ease-in-out 0.12s infinite}}@keyframes hop{0%,12%,100%{transform:none}6%{transform:translateY(-4px)}}</style>
+<rect x=".5" y=".5" width="99" height="91" rx="12" fill="none" stroke="#d9dcd5"/>
+<g class="logo"><path transform="translate(34 18) scale(1.3333)" fill="#3f7a3a" d="M12 .0387C5.3729.0384.0003 5.3931 0 11.9988c-.001 6.6066 5.372 11.9628 12 11.9625 6.628.0003 12.001-5.3559 12-11.9625-.0003-6.6057-5.3729-11.9604-12-11.96m-.829 5.4153h7.55l-7.5805 5.3284h5.1828L5.279 18.5436q2.9466-6.5444 5.892-13.0896"/></g>
+<text x="50.0" y="74" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="500" fill="#5f625b" text-anchor="middle" xml:space="preserve">FastAPI</text>
+</svg>
